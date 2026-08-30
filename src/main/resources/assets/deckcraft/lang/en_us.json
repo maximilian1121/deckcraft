@@ -1,0 +1,23 @@
+{
+  "deckcraft.gui.config.title": "Deckcraft Config",
+  "deckcraft.gui.config.main_category.title": "Widgets",
+  "deckcraft.gui.config.main_category.tooltip": "Configure what widgets to display along with their respective configurations",
+  "deckcraft.gui.config.main_category.battery_overlay.title": "Battery Widget",
+  "deckcraft.gui.config.main_category.battery_overlay.tooltip": "Displays your steamdecks' battery percentage",
+  "deckcraft.gui.config.main_category.open_positioner.title": "Edit Widget Positions",
+  "deckcraft.gui.config.main_category.friend_count_group.title": "Friend Count Widget",
+  "deckcraft.gui.config.main_category.friend_counts.title": "Friend Counts",
+  "deckcraft.gui.config.main_category.friend_counts.tooltip": "Show the number of friends in each status category",
+  "deckcraft.gui.config.main_category.online.title": "Online Friends",
+  "deckcraft.gui.config.main_category.online.tooltip": "Show the number of friends who are currently online",
+  "deckcraft.gui.config.main_category.away.title": "Away Friends",
+  "deckcraft.gui.config.main_category.away.tooltip": "Show the number of friends who are currently away",
+  "deckcraft.gui.config.main_category.offline.title": "Offline Friends",
+  "deckcraft.gui.config.main_category.offline.tooltip": "Show the number of friends who are currently offline",
+  "deckcraft.gui.config.positioner.exit": "Back",
+  "deckcraft.gui.config.positioner.title": "Reposition widgets",
+  "deckcraft.gui.config.steam_category.title": "Steamworks",
+  "deckcraft.gui.config.steam_category.tooltip": "Change various options for the way deckcraft interacts with Steamworks",
+  "deckcraft.gui.config.steam_category.steam_appid.title": "Steam AppId (REQUIRES RESTART)",
+  "deckcraft.gui.config.steam_category.steam_appid.tooltip": "Default is 480. This is necessary so Steamworks4j can connect to the Steamworks library. 480 is Spacewar."
+}

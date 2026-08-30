@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "DeckCraft is a mod that I made initially for myself to view the battery % of my steam deck whilst in minecraft",
+  "authors": [
+    "Maximilian1121"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/deckcraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "ca.maximilian.deckcraft.DeckCraftFabric"
+    ],
+    "modmenu": [
+      "ca.maximilian.deckcraft.impl.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "deckcraft.mixins.json"
+  ],
+  "accessWidener": "deckcraft.ct",
+  "depends": {
+    "fabricloader": ">=0.17",
+    "minecraft": "${minecraft}",
+    "yet_another_config_lib_v3": ">=${yacl_version}"
+  }
+}
