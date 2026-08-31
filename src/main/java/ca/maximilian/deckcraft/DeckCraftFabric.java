@@ -1,3 +1,4 @@
+//? if fabric {
 package ca.maximilian.deckcraft;
 
 import com.codedisaster.steamworks.SteamAPI;import net.fabricmc.api.ClientModInitializer;
@@ -15,3 +16,4 @@ public class DeckCraftFabric implements ClientModInitializer {
         });
     }
 }
+//? }

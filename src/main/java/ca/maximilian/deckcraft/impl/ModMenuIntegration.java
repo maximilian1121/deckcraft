@@ -1,3 +1,4 @@
+//? if fabric {
 package ca.maximilian.deckcraft.impl;
 
 import ca.maximilian.deckcraft.config.YACLScreen;
@@ -10,3 +11,4 @@ public class ModMenuIntegration implements ModMenuApi {
         return YACLScreen::generateScreen;
     }
 }
+//? }

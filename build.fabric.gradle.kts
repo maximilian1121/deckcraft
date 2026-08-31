@@ -1,7 +1,6 @@
 plugins {
     // This plugin applies the correct loom variant based on the Minecraft version
     id("dev.kikugie.loom-back-compat")
-    id("com.modrinth.minotaur") version "2.+"
 }
 
 // DO NOT set group = ...!
@@ -120,6 +119,8 @@ tasks {
 
         val mixinJava = "JAVA_${requiredJava.majorVersion}"
         filesMatching("*.mixins.json") { expand("java" to mixinJava) }
+
+        exclude("META-INF/neoforge.mods.toml")
     }
 
     register<Copy>("buildAndCollect") {
@@ -130,22 +131,5 @@ tasks {
         // loomx.mod(Sources)Jar returns the jar task for the applied loom variant
         from(loomx.modJar.flatMap { it.archiveFile }, loomx.modSourcesJar.flatMap { it.archiveFile })
         into(rootProject.layout.buildDirectory.file("libs/${project.property("mod.version")}"))
-    }
-}
-
-modrinth {
-    token.set(System.getenv("MODRINTH_TOKEN")) // Remember to have the MODRINTH_TOKEN environment variable set or else this will fail - just make sure it stays private!
-    projectId.set("my-project") // This can be the project ID or the slug. Either will work!
-    versionNumber.set("1.0.0") // You don't need to set this manually. Will fail if Modrinth has this version already
-    versionType.set("release") // This is the default -- can also be `beta` or `alpha`
-    uploadFile.set(tasks.jar) // With Loom, this MUST be set to `remapJar` instead of `jar`!
-    gameVersions.addAll("1.18", "1.18.1") // Must be an array, even with only one version
-    loaders.add("fabric") // Must also be an array - no need to specify this if you're using Loom or ForgeGradle
-    dependencies { // A special DSL for creating dependencies
-        // scope.type
-        // The scope can be `required`, `optional`, `incompatible`, or `embedded`
-        // The type can either be `project` or `version`
-        required.project("fabric-api") // Creates a new required dependency on Fabric API
-        optional.version("sodium", "mc1.19.3-0.4.8") // Creates a new optional dependency on this specific version of Sodium
     }
 }

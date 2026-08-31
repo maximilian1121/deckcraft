@@ -1,11 +1,11 @@
 # DeckCraft
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square&logo=github)](LICENSE)
-[![Modrinth Downloads](https://img.shields.io/modrinth/dt/P7dR8mSH?label=Fabric%20API&color=1bd96a&logo=modrinth&style=flat-square)](https://modrinth.com/mod/fabric-api)
-[![Fabric](https://img.shields.io/badge/loader-Fabric-ff6647?style=flat-square&logo=java&logoColor=white)](https://fabricmc.net/)
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1%20%7C%201.21.11%20%7C%2026.2-green?style=flat-square&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
-[![Java](https://img.shields.io/badge/Java-17%20%7C%2021%20%7C%2025-orange?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Stonecutter](https://img.shields.io/badge/build-Stonecutter-yellow?style=flat-square)](https://github.com/kikugie/stonecutter)
+![modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png)
+![github](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_64h.png)
+![git](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/git_64h.png)
+![gradle](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/built-with/gradle_64h.png)
+![java](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/built-with/java_64h.png)
+
 
 A client-side Fabric mod for Minecraft that adds Steam Deck-friendly HUD widgets — battery percentage and Steam friend counts.
 
