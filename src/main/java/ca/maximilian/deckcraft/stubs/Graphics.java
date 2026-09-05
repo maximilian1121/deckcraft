@@ -47,32 +47,39 @@ public class Graphics {
     ) {
         ELAPSED_FRAMES += delta;
 
-        Identifier identifier = DeckCraftCommon.id(DeckCraftCommon.MOD_ID, "textures/gui/sprites/friend_indicator.png");
-
-        int u = Math.clamp(
-                friendStatus.ordinal() * 32,
-                0, 64
+        Identifier identifier = DeckCraftCommon.id(
+                DeckCraftCommon.MOD_ID,
+                "textures/gui/sprites/friend_indicator.png"
         );
 
-        int v = Math.round(ELAPSED_FRAMES / 30f % 4) * 32;
+        int u = Math.clamp(
+                friendStatus.ordinal() * 16,
+                0, 48
+        );
+
+        int v = Math.round(
+                ELAPSED_FRAMES / 30f % 4
+        ) * 16;
 
         //? if >1.21.1 {
         this.original.blit(
-            RenderPipelines.GUI_TEXTURED,
-            identifier, x, y,
-            u, v,
-            16, 16, 32, 32, 96, 128
-        );
-        //?} else {
-        /*this.original.blit(
+                RenderPipelines.GUI_TEXTURED,
                 identifier,
                 x, y,
-                16, 16,
                 u, v,
-                32, 32,
-                96, 128
-        );*///?}
+                16, 16,
+                48, 64
+        );
+        //?} else {
+    /*this.original.blit(
+            identifier,
+            x, y,
+            16, 16,
+            u, v,
+            48, 64
+    );*///?}
     }
+
 
     public void blitSprite(Identifier identifier,
                            int x, int y,
